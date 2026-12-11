@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prenez rendez-vous au salon Éclat et Beauté à Abomey-Calavi : coiffure et onglerie, du lundi au samedi de 9h à 21h.">
+  <meta name="keywords" content="rendez-vous, salon, coiffure, onglerie, Abomey-Calavi">
+  <title>Prendre rendez-vous | Éclat et Beauté</title>
+  <link rel="stylesheet" href="stylle.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header class="entete">
+    <img src="logo.png" alt="Logo Éclat et Beauté" width="50" height="50">
+    <nav>
+      <a href="index.html" title="Accueil">Accueil</a>
+      <a href="Services.html" title="Services">Services</a>
+      <a href="A_propos.html" title="À propos">À propos</a>
+      <a href="Contact.html" title="Contact" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main class="booking-container">
+
+    <div class="contact-col">
+      <h1 class="titre1">Nous contacter</h1>
+
+      <div class="references">
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> E-mail :
+          <a href="mailto:nadineadjovi908@gmail.com">nadineadjovi908@gmail.com</a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp :
+          <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> Téléphone :
+          <a href="tel:+2290142085510">+229 01 42 08 55 10</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Localisation : Abomey-Calavi, Bénin</p>
+      </div>
+
+      <section class="booking-header">
+        <h2 class="titre1">Prenez rendez-vous</h2>
+        <p class="texte">
+          Offrez-vous un moment de beauté et de détente. Réservez votre rendez-vous en quelques clics
+          et laissez-nous prendre soin de vous.
+        </p>
+
+        <div class="opening-hours">
+          <h3 class="texte2">Horaires d'ouverture</h3>
+          <p class="texte">Du lundi au samedi : de 9h00 à 21h00</p>
+          <p class="texte">Dimanche : fermé</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="booking-form">
+      <h2 class="titre1">Formulaire de réservation</h2>
+      <p class="texte">Remplissez les informations ci-dessous. Votre demande sera envoyée par WhatsApp.</p>
+
+      <form action="#" method="POST">
+
+        <div class="form-group">
+          <label for="fullname">Nom complet *</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Votre nom complet" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Téléphone *</label>
+          <input type="tel" id="phone" name="phone" placeholder="Votre numéro de téléphone" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">E-mail *</label>
+          <input type="email" id="email" name="email" placeholder="Votre adresse e-mail" required>
+        </div>
+
+        <div class="form-group">
+          <label for="service">Service souhaité *</label>
+          <select id="service" name="service" required>
+            <option value="">Choisissez un service</option>
+            <option value="coiffure">Coiffure</option>
+            <option value="onglerie">Onglerie</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="date">Date du rendez-vous *</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+
+        <div class="form-group">
+          <label for="time">Heure du rendez-vous *</label>
+          <select id="time" name="time" required>
+            <option value="">Choisissez une heure</option>
+            <option value="09:00">09h00</option>
+            <option value="10:00">10h00</option>
+            <option value="11:00">11h00</option>
+            <option value="12:00">12h00</option>
+            <option value="13:00">13h00</option>
+            <option value="14:00">14h00</option>
+            <option value="15:00">15h00</option>
+            <option value="16:00">16h00</option>
+            <option value="17:00">17h00</option>
+            <option value="18:00">18h00</option>
+            <option value="19:00">19h00</option>
+            <option value="20:00">20h00</option>
+            <option value="21:00">21h00</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message (facultatif)</label>
+          <textarea id="message" name="message" rows="5" placeholder="Précisez vos préférences ou vos besoins..."></textarea>
+        </div>
+
+        <button type="submit">Confirmer mon rendez-vous</button>
+
+        <p class="form-note">* Champs obligatoires.</p>
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-col">
+        <h3>Éclat &amp; Beauté</h3>
+        <nav>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="Services.html">Services</a></li>
+            <li><a href="A_propos.html">À propos</a></li>
+            <li><a href="Contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:nadineadjovi908@gmail.com">nadineadjovi908@gmail.com</a></p>
+        <p><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> <a href="https://wa.me/2290142085510">+229 01 42 08 55 10</a></p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+2290142085510">+229 01 42 08 55 10</a></p>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Abomey-Calavi, Bénin</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Suivez-nous</h3>
+        <p><a href="https://www.facebook.com//1Qabc5iETp/"><i class="fa-brands fa-facebook" aria-hidden="true"></i> Facebook</a></p>
+        <p><a href="https://www.tiktok.com/@dianewebstudio?_r=1&amp;_t=ZS-9Bs3XOaLx7H"><i class="fa-brands fa-tiktok" aria-hidden="true"></i> TikTok</a></p>
+        <p><a href="https://www.instagram.com/nadineadjovi908?evlk=MWRqNzFiZWN5azVmcg=="><i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Éclat &amp; Beauté. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

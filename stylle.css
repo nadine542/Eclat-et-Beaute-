@@ -1,0 +1,608 @@
+/* =========================================================
+   Éclat et Beauté : feuille de style
+   Palette douce prune et or. Un seul fichier pour tout le site.
+   ========================================================= */
+
+/* ---------- Palette ---------- */
+:root {
+  --fond: #1f0b33;        /* fond de page */
+  --surface: #2e1450;     /* entête, cartes, footer */
+  --surface-haute: #3a1c63; /* champs de formulaire, survol */
+  --or: #d8b16a;          /* bordures, boutons */
+  --or-clair: #f6e3b4;    /* titres, survol */
+  --texte: #efe3f5;       /* texte courant */
+  --texte-doux: #bfaed3;  /* texte secondaire */
+
+  --rayon: 16px;
+  --rayon-pilule: 999px;
+  --ombre: 0 4px 16px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--texte);
+  background: var(--fond);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--or);
+}
+
+a:hover {
+  color: var(--or-clair);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--or-clair);
+  line-height: 1.25;
+  margin: 0 0 0.5em;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+strong {
+  color: var(--or);
+  font-weight: 600;
+}
+
+/* ---------- Entête ---------- */
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 12px 20px;
+  background: var(--surface);
+  border-bottom: 1px solid rgba(216, 177, 106, 0.3);
+}
+
+.entete img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 2px solid var(--or);
+  background: var(--surface-haute);
+  object-fit: cover;
+}
+
+.entete nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+}
+
+.entete nav a {
+  color: var(--texte);
+  text-decoration: none;
+  font-size: 15px;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
+}
+
+.entete nav a:hover,
+.entete nav a[aria-current="page"] {
+  color: var(--or-clair);
+  border-bottom-color: var(--or);
+}
+
+/* ---------- Boutons ---------- */
+.bouton,
+.bouton1,
+.bouton2,
+.contenu a,
+.booking-form button {
+  display: inline-block;
+  padding: 12px 24px;
+  border: 1px solid var(--or);
+  border-radius: var(--rayon-pilule);
+  background: var(--or);
+  color: var(--fond);
+  font: inherit;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.bouton:hover,
+.bouton1:hover,
+.contenu a:hover,
+.booking-form button:hover {
+  background: var(--or-clair);
+  border-color: var(--or-clair);
+  color: var(--fond);
+}
+
+.bouton2 {
+  background: transparent;
+  color: var(--or-clair);
+}
+
+.bouton2:hover {
+  background: rgba(216, 177, 106, 0.12);
+  color: var(--or-clair);
+}
+
+/* ---------- Accueil ---------- */
+.Accueil {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 20px 24px;
+  text-align: center;
+}
+
+.second {
+  color: var(--or);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.titre {
+  font-size: clamp(28px, 6vw, 44px);
+  font-weight: 400;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.esperluette {
+  color: var(--or);
+  font-style: italic;
+}
+
+.sous {
+  display: inline-block;
+  font-size: 16px;
+  font-style: italic;
+  font-weight: 400;
+  color: var(--or-clair);
+  border: 1px solid rgba(216, 177, 106, 0.5);
+  border-radius: var(--rayon-pilule);
+  padding: 8px 20px;
+  margin: 0 0 24px;
+}
+
+.paragraphe {
+  max-width: 640px;
+  margin: 0 auto 28px;
+  color: var(--texte-doux);
+}
+
+.Accueil > p:has(.bouton1),
+.Accueil > p:has(.bouton2) {
+  margin: 0 0 12px;
+}
+
+.Accueil > p:has(.bouton1) a,
+.Accueil > p:has(.bouton2) a {
+  display: inline-block;
+}
+
+.contenuecarte {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.carte1,
+.carte2 {
+  flex: 1 1 260px;
+  max-width: 360px;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid rgba(216, 177, 106, 0.35);
+  border-radius: var(--rayon);
+  text-align: left;
+}
+
+.titrecarte1,
+.titrecarte2 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+/* ---------- Titres de section ---------- */
+.services {
+  text-align: center;
+  color: var(--or-clair);
+  font-size: clamp(26px, 5vw, 34px);
+  margin: 32px 16px 12px;
+}
+
+.pservice {
+  max-width: 680px;
+  margin: 0 auto 12px;
+  padding: 0 20px;
+  text-align: center;
+  color: var(--texte-doux);
+}
+
+.Coiffure {
+  text-align: center;
+  font-size: 22px;
+  margin: 40px 16px 24px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(216, 177, 106, 0.4);
+}
+
+.propos {
+  text-align: center;
+  font-size: clamp(26px, 5vw, 34px);
+  margin: 32px 16px 20px;
+}
+
+.titre1 {
+  text-align: center;
+  font-size: clamp(22px, 4vw, 28px);
+  color: var(--or);
+  margin: 0 0 16px;
+}
+
+/* ---------- Grille des prestations ---------- */
+.presentation {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid rgba(216, 177, 106, 0.35);
+  border-radius: var(--rayon);
+  box-shadow: var(--ombre);
+}
+
+.carte img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+}
+
+.carte img:hover {
+  transform: scale(1.03);
+}
+
+.contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+  padding: 16px;
+}
+
+.contenu p {
+  margin: 0;
+  font-size: 15px;
+}
+
+.contenu a {
+  display: block;
+  margin-top: 4px;
+  font-size: 15px;
+}
+
+/* ---------- Lightbox (requis par script.js) ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(15, 5, 25, 0.9);
+  z-index: 1000;
+}
+
+.lightbox.ouvert {
+  display: flex;
+}
+
+.lightbox img {
+  max-width: 95vw;
+  max-height: 90vh;
+  border: 1px solid var(--or);
+  border-radius: var(--rayon);
+}
+
+.lightbox-fermer {
+  position: absolute;
+  top: 12px;
+  right: 16px;
+  background: none;
+  border: none;
+  color: var(--or-clair);
+  font-size: 40px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+/* ---------- Page Contact (rendez-vous) ---------- */
+.booking-container {
+  display: grid;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+@media (min-width: 768px) {
+  .booking-container {
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+  }
+}
+
+.contact-col {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.references,
+.booking-header,
+.booking-form {
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid rgba(216, 177, 106, 0.35);
+  border-radius: var(--rayon);
+}
+
+.references {
+  line-height: 1.8;
+}
+
+.references p {
+  margin: 0 0 6px;
+  font-size: 15px;
+  word-break: break-word;
+}
+
+.references a {
+  color: var(--or-clair);
+}
+
+.booking-header .texte {
+  color: var(--texte-doux);
+}
+
+.opening-hours {
+  margin-top: 16px;
+  padding: 16px 20px;
+  border: 1px solid rgba(216, 177, 106, 0.4);
+  border-radius: var(--rayon);
+}
+
+.opening-hours h3 {
+  font-size: 16px;
+  color: var(--or);
+  margin-bottom: 8px;
+}
+
+.opening-hours p {
+  margin: 0 0 4px;
+  font-size: 15px;
+}
+
+.booking-form .titre1 {
+  margin-bottom: 4px;
+}
+
+.booking-form > .texte {
+  color: var(--texte-doux);
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--or-clair);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid rgba(216, 177, 106, 0.5);
+  border-radius: 10px;
+  background: var(--surface-haute);
+  color: var(--texte);
+  font: inherit;
+  font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: 2px solid var(--or);
+  outline-offset: 1px;
+}
+
+.form-group select {
+  height: 48px;
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.booking-form button {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 20px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}
+
+.form-note {
+  margin: 16px 0 0;
+  font-size: 13px;
+  color: var(--texte-doux);
+  text-align: center;
+}
+
+/* ---------- Page À propos ---------- */
+.equipe {
+  width: 100%;
+  max-width: 820px;
+  height: 380px;
+  margin: 16px auto 24px;
+  padding: 0 16px;
+  object-fit: cover;
+  border: 1px solid rgba(216, 177, 106, 0.4);
+  border-radius: var(--rayon);
+}
+
+.apropos {
+  max-width: 760px;
+  margin: 0 auto 40px;
+  padding: 0 20px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--texte);
+}
+
+.apropos p {
+  margin-bottom: 18px;
+}
+
+/* ---------- Pied de page ---------- */
+.footer {
+  margin-top: 48px;
+  padding: 32px 20px 0;
+  background: var(--surface);
+  border-top: 1px solid rgba(216, 177, 106, 0.3);
+}
+
+.footer-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 28px;
+}
+
+.footer-col h3 {
+  font-size: 17px;
+  color: var(--or);
+  padding-bottom: 8px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid rgba(216, 177, 106, 0.4);
+  display: inline-block;
+}
+
+.footer-col nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-col a {
+  color: var(--texte);
+  text-decoration: none;
+  word-break: break-word;
+}
+
+.footer-col a:hover {
+  color: var(--or-clair);
+}
+
+.footer-col p {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+
+.footer-col p i {
+  width: 20px;
+  color: var(--or);
+}
+
+.footer-bottom {
+  margin-top: 28px;
+  padding: 16px 0;
+  border-top: 1px solid rgba(216, 177, 106, 0.2);
+  text-align: center;
+  font-size: 14px;
+  color: var(--texte-doux);
+}
+
+.footer-bottom p {
+  margin: 0;
+}
+
+/* ---------- Petits écrans ---------- */
+@media (max-width: 600px) {
+  .entete {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .entete nav {
+    justify-content: center;
+  }
+
+  .carte1,
+  .carte2 {
+    max-width: none;
+  }
+
+  .presentation {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+  }
+
+  .footer-container {
+    text-align: center;
+  }
+
+  .footer-col nav ul,
+  .footer-col h3 {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
